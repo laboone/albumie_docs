@@ -18,8 +18,6 @@ The registration procedure is as follows:
  Repeat this for all people you want to register.
 
 You can check registered people from the **People** menu on the left.
-You can also [set classes](/advanced/add-class) for people.
-When classes are set, you can view photos by class on the album **People View** page.
 
 :::tip
 For person registration, choose clear photos that include the full head and shoulders.
