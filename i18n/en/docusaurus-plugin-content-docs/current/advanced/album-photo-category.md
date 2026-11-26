@@ -6,7 +6,26 @@ sidebar_label: 'Categorize Album Photos by Event'
 Using the categorization feature, you can group album photos by events such as sports day or field trip.
 For each category, you can quickly check photo counts and photo lists.
 
-## How to Set Categories
+## Set Categories When Adding Photos
+When you add photos to an album, choose a category first and then select photos. The category is set on the photos you select.
+This works in both **Add Photos** and **Add Photos of This Person**.
+
+Steps:
+
+1. Click **Add Photos** in the top-right area of the album detail page, or **Add Photos of This Person** on the **People View** page.
+2. Under **Category for selected photos**, click the category to set. The selected category is highlighted.
+   To create a new category, click **New category** and enter a name (up to 8 characters). Press Enter, or click a photo while typing, to confirm it.
+3. Click the photos you want to add to select them. The category to be set is shown at the bottom-left of each selected photo.
+   The number next to each category is the number of photos in that category in the whole album after you click **Done**.
+4. To continue selecting photos for another category, switch the category and then select photos. Photos you selected earlier keep their category.
+5. When you finish selecting photos, click **Done**.
+
+:::tip
+Photos selected while no category is chosen get no category. Click the selected category again to clear the choice.
+To change the category of a photo already in the album, click the photo to deselect it, choose a category, and click the photo again to select it.
+:::
+
+## Set Categories in Album Edit Mode
 When categorizing by event, it is convenient to search by shooting date and set categories in bulk.
 Here we show how to bulk-set categories by date search.
 

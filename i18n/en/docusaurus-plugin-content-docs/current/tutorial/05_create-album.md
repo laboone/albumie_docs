@@ -23,8 +23,14 @@ The procedure for selecting album photos is as follows:
  First, try selecting from the full photo list.
 
  Click **Add Photos** in the top-right corner.
- The photo list appears. Click checkmarks on photos you want to add.
+ The photo list appears. Click the photos you want to add to select them.
  After selecting photos, click **Done** to add them to the album.
+
+:::tip Recommended
+If you choose a category under **Category for selected photos** before selecting photos, that category is set on the photos you select afterward.
+Categorizing photos by event, such as sports day or field trip, is useful because you can then check the photo count and photo list for each category.
+For details, see [Categorize Album Photos by Event](/advanced/album-photo-category).
+:::
 
 3. Next, try selecting from photos that contain a specific person.
 
@@ -33,7 +39,7 @@ The procedure for selecting album photos is as follows:
 
 
 4. Click **Add Photos of This Person** next to the person.
- A photo list containing that person appears. Click checkmarks on photos you want to add.
+ A photo list containing that person appears. Click the photos you want to add to select them.
  After selecting photos, click **Done** to add them to the album.
 
 :::tip
@@ -56,17 +62,11 @@ For details, see [Select Photos with Advanced AI](/advanced/auto-select-photos-w
 
 6. After selection completes, a list of added photos is shown.
  If everything looks good, click **Done** in the top-right corner.
- If there are photos you do not want to add, uncheck them and click **Done**.
+ If there are photos you do not want to add, click them to deselect them and click **Done**.
  To cancel all additions, click the **X** button in the top-left corner.
 
 
  You can also click the **List of Added Photos by Person** tab to compare existing album photos and newly auto-selected photos by person.
-
-:::tip
-It is useful to classify album photos by events (e.g., sports day, graduation ceremony).
-Then you can quickly see how many photos you have per event.
-For classification steps, see [Categorize Album Photos by Event](/advanced/album-photo-category).
-:::
 
 This is how Albumie helps you select photos efficiently.
 Auto-select is especially useful when you need to include many photos.
