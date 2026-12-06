@@ -27,8 +27,18 @@ Your upload count resets to 0 on your renewal date each month.
    Your current plan appears. Click **Payment Settings** to open the plan details page.
 
 
-3. On the plan details page, click the button to change your plan.
-   A list of available plans appears. Choose the plan you want, review the details, and confirm the change.
+3. On the plan details page (the payment management page), click **Update subscription**.
+
+
+4. A list of available plans and their monthly prices appears. Your current plan is marked as such.
+   Click **Select** for the plan you want to use.
+
+
+5. Click **Continue** at the bottom of the screen, review the details, and confirm the change.
+
+:::note
+Button labels may differ slightly depending on your screen. Please follow the labels shown on screen.
+:::
 
 ## When does the change take effect?
 Your new plan takes effect on your **next renewal date**.
