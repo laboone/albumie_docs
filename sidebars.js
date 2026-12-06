@@ -100,6 +100,10 @@ const sidebars = {
         },
         {
           type: 'doc',
+          id: 'plan/change-plan',
+        },
+        {
+          type: 'doc',
           id: 'plan/cancel-plan',
         },
         {
