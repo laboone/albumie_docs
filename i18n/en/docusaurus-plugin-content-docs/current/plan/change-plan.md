@@ -21,7 +21,10 @@ If you have a recurring plan (subscription), you can switch to a different plan.
    Click **Select** for the plan you want to use.
 
 
-5. Click **Continue** at the bottom of the screen to change your plan.
+5. Click **Continue** at the bottom of the screen.
+
+
+6. On the confirmation page, review the details and click **Confirm** to change your plan.
 
 ## When does the change take effect?
 Your new plan takes effect on your **next renewal date**.
