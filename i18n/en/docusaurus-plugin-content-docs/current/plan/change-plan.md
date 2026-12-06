@@ -4,7 +4,6 @@ sidebar_label: 'Change Plan'
 
 # Change Plan
 If you have a recurring plan (subscription), you can switch to a different plan.
-You can both upgrade and downgrade.
 
 ## Steps to change your plan
 
@@ -15,7 +14,7 @@ You can both upgrade and downgrade.
    Your current plan appears. Click **Payment Settings** to open the plan details page.
 
 
-3. On the plan details page (the payment management page), click **Update subscription**.
+3. On the plan details page, click **Update subscription**.
 
 
 4. A list of available plans and their monthly prices appears. Your current plan is marked as such.
@@ -36,7 +35,7 @@ Your new plan takes effect on your **next renewal date**.
 - The upload limit also switches to the new plan's limit on the next renewal date. Until then, you can keep using the limit of your current plan.
 
 :::info About the plan details page and Albumie
-On the plan details page (the payment management page), the new plan is shown as your "current plan" right after you change it.  
+On the plan details page, the new plan is shown as your "current plan" right after you change it.  
 However, the plan and limit shown in Albumie switch to the new ones only on your next renewal date.  
 This difference until the renewal date is normal. It means your change has been scheduled correctly.
 :::
