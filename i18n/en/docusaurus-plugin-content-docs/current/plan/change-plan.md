@@ -6,18 +6,6 @@ sidebar_label: 'Change Plan'
 If you have a recurring plan (subscription), you can switch to a different plan.
 You can both upgrade and downgrade.
 
-## Plans and limits
-You can choose from the following four plans. They differ in the number of photos you can upload each month.
-
-| Plan | Monthly upload limit |
-| --- | --- |
-| Starter | 2,500 photos |
-| Basic | 5,000 photos |
-| Standard | 10,000 photos |
-| Premium | 20,000 photos |
-
-Your upload count resets to 0 on your renewal date each month.
-
 ## Steps to change your plan
 
 1. Click the settings icon (gear icon) in the header.
@@ -54,5 +42,4 @@ This difference until the renewal date is normal. It means your change has been 
 :::
 
 ## Notes
-- You can only choose plans in the same currency as your subscription (USD).
 - The 30-day plan (one-time payment) cannot be changed.
