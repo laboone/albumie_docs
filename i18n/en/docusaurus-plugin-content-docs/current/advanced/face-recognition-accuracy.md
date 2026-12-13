@@ -54,6 +54,6 @@ Steps:
 :::caution What to check before changing the setting
 The AI may also flag small faces as blurry, for example in class group photos.
 
-Before changing the setting, open a photo and click the info icon to check the similarity scores and look for **⚠ Blurry** warnings.
-The warning appears after the similarity score for each face flagged as blurry, as in "90% (⚠ Blurry)".
+Before changing the setting, open a photo in **People View** and click the info icon to check the similarity scores.
+For each face flagged as blurry, **⚠ Blurry** appears after its similarity score, as in "90% (⚠ Blurry)".
 :::
