@@ -9,6 +9,8 @@ Click the **︙** button in the top-right corner and choose:
 - **Download File Name List** to download the list
 - **Download Files** to download files
 
+When you choose **Download Files**, a confirmation popup appears. Click **Download** to save all photos in the album as zip files of 30 photos each.
+If you have [categorized the photos in the album by event](/advanced/album-photo-category.md), you can also download photos separated by category, or only the photos in the selected category.
 
 :::info
 When downloading files, your browser may show a popup asking for permission to download multiple files.

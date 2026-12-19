@@ -62,6 +62,8 @@ Steps:
    leave the category field empty, and click **Set**.
 
 :::tip
-You can download photos from the selected category.
-Click the category you want to download, then click the **︙** button in the top-right area and choose **Download Selected Category Files**.
+You can download photos by category.
+Click the **︙** button in the top-right area and choose **Download Files**. In the popup that appears, choose which photos to download.
+Choose **All photos (separated by category)** to save separate zip files for each category.
+When a category is selected, choose **Only photos in the selected category** to download only the photos in that category.
 :::
